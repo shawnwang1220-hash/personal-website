@@ -596,17 +596,20 @@ a.tag:hover { background: color-mix(in srgb, var(--accent) 18%, var(--tag)); tex
     --r-edu-pb: 3px;
   }
   /* 英文：10.5pt → 3 页，10pt → 2 页且末页余约 32mm。这段余量是给
-     「浏览器打印时仍勾着页眉页脚」兜底的 —— 页眉页脚会吃掉部分 @page 边距。 */
+     「浏览器打印时仍勾着页眉页脚」兜底的 —— 页眉页脚会吃掉部分 @page 边距。
+     2026-12：英文正文按校对稿重写后比原来长了约 200px（Summary 拆两段、
+     多处改成完整句式），单靠 10pt 已顶到第 3 页，这里再把行高与块间距
+     各收一档（连字符那套字号与页边距不动），余量回到约 30px。 */
   html:lang(en) {
     --r-page: 11mm 12mm;
     --r-body: 10pt;        --r-lh: 1.4;
     --r-header-pb: 9px;    --r-header-mb: 12px;
     --r-name: 19pt;        --r-role: 10.5pt;   --r-role-mt: 2px;
     --r-contact-lh: 1.45;
-    --r-section-mt: 10px;  --r-h: 12pt;        --r-h-mb: 5px;   --r-h-bar: 12px;
-    --r-summary-lh: 1.45;
-    --r-job-mb: 6px;       --r-job-pl: 9px;    --r-jobtitle: 10.5pt;
-    --r-meta-mb: 3px;      --r-li-mt: 1.5px;   --r-li-lh: 1.4;
+    --r-section-mt: 8px;   --r-h: 12pt;        --r-h-mb: 5px;   --r-h-bar: 12px;
+    --r-summary-lh: 1.4;
+    --r-job-mb: 4px;       --r-job-pl: 9px;    --r-jobtitle: 10.5pt;
+    --r-meta-mb: 3px;      --r-li-mt: 0.5px;   --r-li-lh: 1.28;
     --r-skill-mb: 4px;
     --r-tags-gap: 4px 6px; --r-tags-mt: 3px;
     --r-tag: 8.5pt;        --r-tag-pad: 1.5px 8px;
