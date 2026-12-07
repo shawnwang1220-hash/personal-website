@@ -8,6 +8,13 @@ import { withTrailingSlash } from "../../i18n/config";
 const lang = "en" as const;
 const copy = getSiteCopy(lang);
 
+/** 简历正文显示的姓名：英文用拼音，与中文简历页的「王天旭」对应。 */
+const fullName = "Tianxu Wang";
+
+/**
+ * 注意：SEO 描述与结构化数据仍按站点的英文品牌名（Shawn Wang）输出，
+ * 与全站 Person 实体保持一致；只有页面上可见的姓名换了。
+ */
 const description =
   "Shawn Wang's résumé — 7 years in B2B digital marketing, focused on global demand generation systems and marketing technology.";
 
@@ -76,7 +83,7 @@ const jsonLd = [
       <!-- Header: name + contact -->
       <header class="resume-header">
         <div>
-          <h1 class="resume-name">Shawn Wang</h1>
+          <h1 class="resume-name">{fullName}</h1>
           <p class="resume-role">Digital Marketing &amp; MarTech Consultant · Global B2B Demand Generation</p>
         </div>
         <div class="resume-contact">
@@ -94,7 +101,7 @@ const jsonLd = [
           </div>
           <div class="row"><span>Location: Beijing, China</span><span>Gender: Male</span><span>Degree: Master’s</span></div>
           <div class="row resume-socials">
-            <SocialLinks only={["linkedin", "github"]} person={copy.author.name} lang={lang} externalHint={false} />
+            <SocialLinks only={["linkedin", "github"]} person={fullName} lang={lang} externalHint={false} />
           </div>
         </div>
       </header>
