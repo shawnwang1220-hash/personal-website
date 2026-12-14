@@ -606,10 +606,10 @@ a.tag:hover { background: color-mix(in srgb, var(--accent) 18%, var(--tag)); tex
     --r-header-pb: 9px;    --r-header-mb: 12px;
     --r-name: 19pt;        --r-role: 10.5pt;   --r-role-mt: 2px;
     --r-contact-lh: 1.45;
-    --r-section-mt: 8px;   --r-h: 12pt;        --r-h-mb: 5px;   --r-h-bar: 12px;
-    --r-summary-lh: 1.4;
-    --r-job-mb: 4px;       --r-job-pl: 9px;    --r-jobtitle: 10.5pt;
-    --r-meta-mb: 3px;      --r-li-mt: 0.5px;   --r-li-lh: 1.28;
+    --r-section-mt: 7px;   --r-h: 12pt;        --r-h-mb: 5px;   --r-h-bar: 12px;
+    --r-summary-lh: 1.36;
+    --r-job-mb: 3px;       --r-job-pl: 9px;    --r-jobtitle: 10.5pt;
+    --r-meta-mb: 3px;      --r-li-mt: 0.5px;   --r-li-lh: 1.19;
     --r-skill-mb: 4px;
     --r-tags-gap: 4px 6px; --r-tags-mt: 3px;
     --r-tag: 8.5pt;        --r-tag-pad: 1.5px 8px;
